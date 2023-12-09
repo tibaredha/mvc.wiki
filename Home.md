@@ -1,1 +1,3 @@
-![](./tiba.jpg)Welcome to the mvc wiki!
+
+
+![](https://github.com/tibaredha/mvc/tiba..jpg)
