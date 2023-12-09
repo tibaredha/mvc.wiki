@@ -1,1 +1,1 @@
-Welcome to the mvc wiki!
+![](tiba.jpg)Welcome to the mvc wiki!
